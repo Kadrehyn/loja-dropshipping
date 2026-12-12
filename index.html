@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TudoAqui Store — Eletrônicos, Moda, Casa, Pets e Beleza</title>
+  <meta name="description" content="TudoAqui Store: eletrônicos, moda, casa e decoração, pets e beleza em um só lugar. Frete grátis em pedidos acima de R$ 149." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topo">
+    <div class="marca">
+      <span class="logo" aria-hidden="true">🛍️</span>
+      <div>
+        <h1>TudoAqui Store</h1>
+        <p>Eletrônicos, moda, casa, pets e beleza</p>
+      </div>
+    </div>
+    <div class="busca-carrinho">
+      <input type="search" id="busca" placeholder="Buscar produto... (ex.: fone, luminária)" aria-label="Buscar produto" />
+      <button class="botao botao-carrinho" id="abrir-carrinho" aria-label="Abrir carrinho">🛒 Carrinho <span id="contador-carrinho">0</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h2>Tudo o que você procura, em um só lugar</h2>
+      <p>5 nichos, 20 produtos selecionados e frete grátis em pedidos acima de R$ 149.</p>
+      <a class="botao" href="#produtos">Ver ofertas</a>
+    </section>
+
+    <section id="produtos" aria-label="Produtos">
+      <h2 class="titulo-secao">Nossos produtos</h2>
+      <div class="filtros" role="group" aria-label="Filtrar por nicho">
+        <button class="filtro ativo" data-nicho="todos">Todos</button>
+        <button class="filtro" data-nicho="eletronicos">📱 Eletrônicos e gadgets</button>
+        <button class="filtro" data-nicho="moda">👕 Moda e acessórios</button>
+        <button class="filtro" data-nicho="casa">🏠 Casa e decoração</button>
+        <button class="filtro" data-nicho="pets">🐶 Pets</button>
+        <button class="filtro" data-nicho="beleza">💄 Beleza e cuidados</button>
+      </div>
+      <p class="resultado-busca" id="resultado-busca" role="status"></p>
+      <div class="grade" id="grade"></div>
+    </section>
+
+    <section class="cartao-info" id="como-funciona">
+      <h2>Como funciona o dropshipping?</h2>
+      <ol>
+        <li><strong>Você compra aqui</strong> e paga com Pix, cartão ou boleto.</li>
+        <li><strong>Seu pedido vai direto para o fornecedor</strong>, que separa e embala o produto.</li>
+        <li><strong>O fornecedor envia para o seu endereço</strong> — você não precisa sair de casa e a loja não guarda estoque.</li>
+        <li><strong>Você acompanha o rastreio</strong> e recebe em casa. Prazo médio: 7 a 20 dias úteis, conforme o fornecedor e a sua região.</li>
+      </ol>
+      <p>Como não há estoque parado, a loja consegue oferecer mais variedade e preços menores. Em compensação, o prazo de entrega depende do fornecedor, e é ele quem faz o envio.</p>
+    </section>
+
+    <section class="cartao-info">
+      <h2>Perguntas frequentes</h2>
+      <details>
+        <summary>Como recebo meu pedido?</summary>
+        <p>Depois da confirmação do pagamento, o fornecedor prepara o envio e você recebe o código de rastreio por e-mail.</p>
+      </details>
+      <details>
+        <summary>Qual é o prazo de entrega?</summary>
+        <p>De 7 a 20 dias úteis, dependendo do fornecedor e da sua região. O prazo exato aparece no checkout de cada pedido.</p>
+      </details>
+      <details>
+        <summary>Posso trocar ou devolver?</summary>
+        <p>Sim, em até 7 dias após o recebimento, conforme o Código de Defesa do Consumidor. O produto deve estar sem uso e na embalagem original.</p>
+      </details>
+      <details>
+        <summary>Quais formas de pagamento?</summary>
+        <p>Pix, cartão de crédito e boleto. O pagamento é processado com segurança e seus dados não ficam salvos na loja.</p>
+      </details>
+      <details>
+        <summary>Vocês têm loja física?</summary>
+        <p>Não. A TudoAqui Store é 100% online e trabalha com fornecedores parceiros, no modelo dropshipping.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer>
+    <p>🛍️ <strong>TudoAqui Store</strong> — Eletrônicos, moda, casa, pets e beleza.</p>
+    <p>Frete grátis em pedidos acima de R$ 149 · Troca em até 7 dias · Pagamento seguro</p>
+    <p>Contato: contato@exemplo.com</p>
+  </footer>
+
+  <div class="carrinho-painel" id="carrinho-painel" hidden>
+    <div class="carrinho-conteudo">
+      <h2>Seu carrinho</h2>
+      <ul id="itens-carrinho"></ul>
+      <p class="total">Total: <strong id="total-carrinho">R$ 0,00</strong></p>
+      <div class="botoes-carrinho">
+        <button class="botao" id="finalizar-compra">Finalizar compra</button>
+        <button class="botao botao-fantasma" id="fechar-carrinho">Continuar comprando</button>
+      </div>
+      <div class="checkout-aviso" id="checkout-aviso" hidden>
+        <h3>Resumo do pedido (simulação)</h3>
+        <p id="resumo-pedido"></p>
+        <p><strong>Isso é apenas uma simulação.</strong> Nenhum pedido foi criado e nada foi cobrado. Para vender de verdade, a loja precisa ligar o pagamento real (Pix via Mercado Pago) e o envio pelo fornecedor. Veja o <code>README.md</code> para o passo a passo.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
